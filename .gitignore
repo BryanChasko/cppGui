@@ -21,3 +21,5 @@
 # placeholder for subdirectory files to include
 #!*/libraries/
 #!*/otherFutureDirectories
+.scratch/
+!CONTRIBUTING.md
